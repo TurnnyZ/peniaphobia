@@ -1,0 +1,31 @@
+# Vivado generated files & project artifacts
+.Xil/
+*.jou
+*.log
+*.str
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+*.srcs/
+*.xpr
+*.bit
+*.bin
+*.ltx
+xsim.dir/
+
+# Python & controller local runtime config
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+tools/joy_config.json
+
+# Editor / OS / local scratch
+.claude/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
